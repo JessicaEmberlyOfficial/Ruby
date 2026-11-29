@@ -37,5 +37,5 @@ python run.py
 
 ### Usage Notes
 ```
-You can run the (*.txt) file, post-creation, into Stra1n, and encrypt your file, but you can also customize your Stra1n's (*.ini) file to encode the data before it is encrypted.
+You can run the (*.txt) file, post-creation, into Stra1n, and encrypt your file, but you can also customize your Stra1n's (*.ini) file to obfuscate the data before it is encrypted.
 ```
